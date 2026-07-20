@@ -1,0 +1,11 @@
+﻿id_employe,nom,prenom,nom_departement,nb_evaluations,score_moyen
+1309,Nom_1309,Prenom_1309,Informatique,12,59.4
+582,Nom_582,Prenom_582,Informatique,12,62.0
+1001,Nom_1001,Prenom_1001,Service Client,12,63.2
+31,Nom_31,Prenom_31,Ventes,12,63.3
+1425,Nom_1425,Prenom_1425,Marketing,12,63.3
+1445,Nom_1445,Prenom_1445,Ventes,12,63.3
+39,Nom_39,Prenom_39,Opérations,12,63.8
+141,Nom_141,Prenom_141,Informatique,12,63.9
+366,Nom_366,Prenom_366,Service Client,12,63.9
+985,Nom_985,Prenom_985,Marketing,12,64.1

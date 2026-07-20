@@ -1,0 +1,15 @@
+Q1: 1 lignes -> resultats_sql/Q1.csv
+Q2: 1 lignes -> resultats_sql/Q2.csv
+Q3: 10 lignes -> resultats_sql/Q3.csv
+Q4: 10 lignes -> resultats_sql/Q4.csv
+Q5: 656 lignes -> resultats_sql/Q5.csv
+Q6: 10 lignes -> resultats_sql/Q6.csv
+Q7: 10 lignes -> resultats_sql/Q7.csv
+Q8: 10 lignes -> resultats_sql/Q8.csv
+Q9: 5 lignes -> resultats_sql/Q9.csv
+Q10: 10 lignes -> resultats_sql/Q10.csv
+Q11: 2 lignes -> resultats_sql/Q11.csv
+Q12: 5 lignes -> resultats_sql/Q12.csv
+Q13: 0 lignes -> resultats_sql/Q13.csv
+Q14: 2 lignes -> resultats_sql/Q14.csv
+Q15: 50 lignes -> resultats_sql/Q15.csv

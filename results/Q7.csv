@@ -1,0 +1,11 @@
+﻿id_employe,nom,prenom,nom_departement,nb_evaluations,score_moyen_3_trimestres
+493,Nom_493,Prenom_493,Direction Générale,3,98.3
+1156,Nom_1156,Prenom_1156,Ressources Humaines,3,97.3
+1009,Nom_1009,Prenom_1009,Data & Analytics,3,96.0
+424,Nom_424,Prenom_424,Opérations,3,95.0
+536,Nom_536,Prenom_536,Ventes,3,95.0
+549,Nom_549,Prenom_549,Ventes,3,94.7
+852,Nom_852,Prenom_852,Marketing,3,94.7
+1366,Nom_1366,Prenom_1366,Opérations,3,94.7
+1490,Nom_1490,Prenom_1490,Marketing,3,94.3
+233,Nom_233,Prenom_233,Juridique,3,94.0
